@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+
+:root {
+  font-family: system-ui, "Segoe UI", sans-serif;
+  color: #182b2a;
+  background: #f1f5f4;
+  font-synthesis: none;
+}
+
+body { margin: 0; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .6; }
+:focus-visible { outline: 3px solid #3a8a83; outline-offset: 3px; }
