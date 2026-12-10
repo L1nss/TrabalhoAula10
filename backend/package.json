@@ -1,7 +1,0 @@
-{
-  "name": "chamados-api",
-  "private": true,
-  "type": "module",
-  "scripts": { "dev": "node --watch server.js", "start": "node server.js" },
-  "dependencies": { "sqlite": "^5.1.1", "sqlite3": "^5.1.7" }
-}

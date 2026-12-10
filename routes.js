@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { lerJson } from './middlewares/json.js';
+import { lerJson } from './json.js';
 
 const campos = ['titulo', 'descricao', 'solicitante', 'prioridade'];
 const prioridades = ['Baixa', 'Media', 'Alta'];

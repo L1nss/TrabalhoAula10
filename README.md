@@ -6,23 +6,20 @@ Painel de suporte técnico com React e Vite, API REST com o módulo HTTP do Node
 
 Use Node.js 22.12 ou uma versão mais recente.
 
-No terminal do backend, a partir da raiz do projeto:
+Na raiz do projeto, instale as dependências e inicie a API.
 
 ```powershell
-cd backend
 npm.cmd ci
+npm.cmd run api
+```
+
+Em outro terminal, na mesma pasta, inicie a interface.
+
+```powershell
 npm.cmd run dev
 ```
 
-Em outro terminal, também a partir da raiz do projeto:
-
-```powershell
-cd frontend
-npm.cmd ci
-npm.cmd run dev
-```
-
-Abra [http://localhost:5173](http://localhost:5173). A API roda na porta 3333 e cria `backend/database.sqlite` automaticamente.
+Abra [http://localhost:5173](http://localhost:5173). A API roda na porta 3333 e cria `database.sqlite` automaticamente.
 
 ## Demonstração
 
